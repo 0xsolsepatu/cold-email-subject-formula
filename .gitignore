@@ -1,0 +1,4 @@
+kit.zip
+*-kit/
+*.tar.gz
+__pycache__/
